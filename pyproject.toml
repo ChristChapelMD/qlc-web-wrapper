@@ -1,0 +1,22 @@
+[project]
+name = "qlc-web-wrapper"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Demilade Daniel-Akanle",email = "76265069+OODemi52@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi (>=0.116.1,<0.117.0)",
+    "uvicorn (>=0.35.0,<0.36.0)",
+    "httpx (>=0.28.1,<0.29.0)"
+]
+
+[tool.poetry]
+packages = [{include = "qlc_web_wrapper", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
